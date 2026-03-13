@@ -95,10 +95,12 @@ https://github.com/Global-Integration-And-Innovation
 
 ## 📍 Institution
 
-Child Health Care Arambag  
-Hooghly, West Bengal, India
+**Sri Yoga Center Trust (SYCAT)**  
+Kunarpur, Sihar, Bankura, West Bengal, India  
 
-Sri Yoga Center Trust – Kunarpur
+**Child Health Care Arambag (CHCA)**  
+Clinical Wing of Sri Yoga Center Trust (SYCAT)  
+Hooghly, West Bengal, India
 
 ---
 
