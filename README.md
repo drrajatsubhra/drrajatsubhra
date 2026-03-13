@@ -6,6 +6,14 @@ President – Sri Yoga Center Trust, Kunarpur
 
 ---
 
+## 🌐 Organisation
+
+**Global Integration and Innovation (GII)**  
+An open-science initiative integrating scientific, medical and philosophical frameworks.
+
+Organisation  
+https://github.com/Global-Integration-And-Innovation
+
 ## 🔬 Major Scientific Framework
 
 ### SMETA – Space–Mass–Energy–Time–Ātman
