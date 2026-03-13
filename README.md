@@ -1,8 +1,10 @@
 # Dr Rajatsubhra Mukhopadhyay
 
-Physician • Medical Innovator • Independent Researcher  
+Independent Clinician-Scientist working on integrative frameworks 
+connecting medicine, consciousness studies, and structural science.
+
 Director – Child Health Care Arambag  
-President – Sri Yoga Center Trust, Kunarpur  
+President(POA) – Sri Yoga Center Trust, Kunarpur  
 
 ---
 
@@ -93,11 +95,11 @@ https://indologyblog.blogspot.com/
 ORCID  
 https://orcid.org/0000-0001-5658-8016
 
-Zenodo  
-https://zenodo.org
+Zenodo Community 
+https://zenodo.org/communities/sycat-innovation
 
-GitHub Organization  
-https://github.com/Global-Integration-And-Innovation
+ResearchGate  
+https://www.researchgate.net/profile/Rajatsubhra-Mukhopadhyay
 
 ---
 
@@ -114,5 +116,6 @@ Hooghly, West Bengal, India
 
 ## Vision
 
-To integrate **science, medicine, and Vedic wisdom**  
-through structural frameworks such as **SMETA (Space–Mass–Energy–Time–Ātman)**.
+To develop integrative frameworks connecting 
+scientific inquiry, clinical innovation, and Vedic knowledge systems,
+with SMETA as a structural lens for understanding physical and experiential reality.
